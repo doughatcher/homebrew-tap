@@ -1,6 +1,6 @@
 cask "transcripts" do
-  version "1.1.2"
-  sha256 "b391177f17bcb621e00dac286a785bd7da7b293510b310e07ac4319fc7dbf5e0"
+  version "1.1.3"
+  sha256 "57fb9707b17dbcc33683ace9fde88e0aba10e02f2b05470bee2d897a4507c274"
 
   url "https://transcripts.doughatcher.com/Transcripts-#{version}.zip"
   name "Transcripts"
